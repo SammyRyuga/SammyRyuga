@@ -15,9 +15,6 @@ I'm a Computer Science student at **VIT Vellore**, interested in systems program
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
 | [Piccolo ORM](https://github.com/piccolo-orm/piccolo) | [Fixed NULL inequality in QueryString expressions (#1455)](https://github.com/piccolo-orm/piccolo/pull/1455) | Merged |
-| [P4 compiler (p4c)](https://github.com/p4lang/p4c) | [Validation of structured `tc_type` annotations (#6051)](https://github.com/p4lang/p4c/pull/6051) | Open PR |
-
-I'm also exploring scientific software through QuTiP, with a growing interest in compiler design and quantum simulation.
 
 ### Selected projects
 
