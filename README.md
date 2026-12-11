@@ -2,12 +2,50 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samanyu-pattanayak-8757551a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7DD3FC?style=for-the-badge&labelColor=161B22" alt="Connect on LinkedIn" /></a>
+  <a href="https://samanyu-portfolio-eosin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-86EFAC?style=for-the-badge&labelColor=161B22" alt="Visit my portfolio" /></a>
   <a href="https://github.com/SammyRyuga?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-C4B5FD?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="Explore my projects" /></a>
 </p>
 
 ### A little about me
 
-Computer Science student at **VIT Vellore**. I enjoy figuring out how things work, then building something with what I learn — from Python tools and cloud applications to interactive worlds in Unity.
+I'm a Computer Science student at **VIT Vellore**, interested in systems programming, compilers, quantum computing and building software that solves real problems. I enjoy working across the stack, from debugging database queries and compiler passes to building on-device AI applications and interactive simulations.
+
+### Open-source contributions
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| [Piccolo ORM](https://github.com/piccolo-orm/piccolo) | [Fixed NULL inequality in QueryString expressions (#1455)](https://github.com/piccolo-orm/piccolo/pull/1455) | Merged |
+| [P4 compiler (p4c)](https://github.com/p4lang/p4c) | [Validation of structured `tc_type` annotations (#6051)](https://github.com/p4lang/p4c/pull/6051) | Open PR |
+
+I'm also exploring scientific software through QuTiP, with a growing interest in compiler design and quantum simulation.
+
+### Selected projects
+
+| Project | What it does |
+| :--- | :--- |
+| **[LayOver](https://github.com/ryanfer123/LayOver)** · COMPUTE 50 | Team-built traffic intelligence platform using SUMO, congestion forecasting, matched simulation replays and operator-reviewed interventions. [My release integration PR](https://github.com/ryanfer123/LayOver/pull/11). |
+| **[FairBill](https://github.com/ryanfer123/FairBill)** · AgenticX 2.0 | Team-built Android billing assistant combining on-device AI, OCR and evidence-linked questions about hospital charges. [Product site](https://fairbill-product.onrender.com/). |
+| **[LifeAnchor](https://github.com/SammyRyuga/LifeAnchor)** | Voice-first, local-first Android memory companion that answers from saved records rather than guessing. [Website](https://life-anchor.onrender.com/) · [Releases](https://github.com/SammyRyuga/LifeAnchor/releases). |
+| **[Tactile](https://github.com/SammyRyuga/tactile)** · COMPUTE 50 | Turns engineering proposals into testable claims, records review evidence and generates decision memos. [Live demo](https://tactile-compute50.onrender.com/). |
+| **[sqlite-workqueue](https://github.com/SammyRyuga/sqlite-workqueue)** | Dependency-free Python job queue with atomic claims, worker leases, bounded retries and crash recovery. [PyPI](https://pypi.org/project/sqlite-workqueue/). |
+| **[dotenv-contract](https://github.com/SammyRyuga/dotenv-contract)** | Dependency-free Python CLI for detecting configuration drift without revealing environment variable values. |
+| **[NEXUS OS](https://github.com/SammyRyuga/NEXUS-OS)** | Live process telemetry and workload controls. |
+| **[Cloud Intent Guardian](https://github.com/SammyRyuga/Cloud-Intent-Guardian)** | Checks AWS infrastructure against architectural intent. |
+
+### Other projects
+
+| Project | Focus |
+| :--- | :--- |
+| [REMNANT](https://github.com/SammyRyuga/REMNANT_WT) | Team-built Unity VR experience |
+| [Investment Garden](https://github.com/SammyRyuga/Investment_Garden) | Financial literacy through interactive play |
+| [AQI Index Predictor](https://github.com/SammyRyuga/AQI-INDEX-PREDICTOR) | Team project exploring air-quality prediction |
+
+### Research interests
+
+- Quantum programming languages, compilers and simulation
+- Concurrent systems, durable execution and software reliability
+- Software supply-chain reliability and empirical evaluation
+- Local-first and on-device AI
 
 ### My toolkit
 
@@ -20,11 +58,12 @@ Computer Science student at **VIT Vellore**. I enjoy figuring out how things wor
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=151515)
 
-**Backend & cloud**
+**Backend, systems & cloud**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
@@ -34,14 +73,6 @@ Computer Science student at **VIT Vellore**. I enjoy figuring out how things wor
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Things I've built
-
-| Under the hood | Beyond the terminal |
-| :--- | :--- |
-| **[NEXUS OS](https://github.com/SammyRyuga/NEXUS-OS)** — live process telemetry and workload controls | **[REMNANT](https://github.com/SammyRyuga/REMNANT_WT)** — a team-built Unity VR experience |
-| **[Cloud Intent Guardian](https://github.com/SammyRyuga/Cloud-Intent-Guardian)** — checking AWS infrastructure against architecture intent | **[AQI Index Predictor](https://github.com/SammyRyuga/AQI-INDEX-PREDICTOR)** — a team project exploring air-quality prediction |
-| **[sqlite-workqueue](https://github.com/SammyRyuga/sqlite-workqueue)** — persistent jobs, worker leases and retries | **[Investment Garden](https://github.com/SammyRyuga/Investment_Garden)** — financial literacy through interactive play |
 
 ### The last 31 days
 
