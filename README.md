@@ -20,7 +20,7 @@ I'm a Computer Science student at **VIT Vellore**, interested in systems program
 
 | Project | What it does |
 | :--- | :--- |
-| **[LayOver](https://github.com/ryanfer123/LayOver)** · COMPUTE 50 | Team-built traffic intelligence platform using SUMO, congestion forecasting, matched simulation replays and operator-reviewed interventions. [My release integration PR](https://github.com/ryanfer123/LayOver/pull/11). |
+| **[LayOver](https://github.com/ryanfer123/LayOver)** · COMPUTE 50 | Team-built traffic intelligence platform using SUMO, congestion forecasting, matched simulation replays and operator-reviewed interventions. |
 | **[FairBill](https://github.com/ryanfer123/FairBill)** · AgenticX 2.0 | Team-built Android billing assistant combining on-device AI, OCR and evidence-linked questions about hospital charges. [Product site](https://fairbill-product.onrender.com/). |
 | **[LifeAnchor](https://github.com/SammyRyuga/LifeAnchor)** | Voice-first, local-first Android memory companion that answers from saved records rather than guessing. [Website](https://life-anchor.onrender.com/) · [Releases](https://github.com/SammyRyuga/LifeAnchor/releases). |
 | **[Tactile](https://github.com/SammyRyuga/tactile)** · COMPUTE 50 | Turns engineering proposals into testable claims, records review evidence and generates decision memos. [Live demo](https://tactile-compute50.onrender.com/). |
