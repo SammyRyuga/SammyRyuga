@@ -8,7 +8,7 @@
 
 ### A little about me
 
-I'm a Computer Science student at **VIT Vellore**, interested in systems programming, compilers, quantum computing and building software that solves real problems. I enjoy working across the stack, from debugging database queries and compiler passes to building on-device AI applications and interactive simulations.
+I'm a Computer Science and Engineering student at VIT Vellore, interested in systems programming, compilers, quantum computing and building software that solves real world problems. I enjoy working across the stack, from debugging database queries and compiler passes to building on-device AI applications and interactive simulations.
 
 ### Open-source contributions
 
