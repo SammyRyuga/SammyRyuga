@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Samanyu Pattanayak</title>
-  <desc id="desc">Computer Science at VIT Vellore. A midnight canvas with cyan and lilac circuit paths.</desc>
+  <desc id="desc">Computer Science and Engineering at VIT Vellore. A midnight canvas with cyan and lilac circuit paths.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#263247"/></pattern>
     <linearGradient id="accent"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
@@ -11,7 +11,7 @@
   <text x="76" y="71" fill="#7dd3fc" font-family="monospace" font-size="14" letter-spacing="4">SAMMYRYUGA / GITHUB</text>
   <text x="73" y="140" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="57" font-weight="700">Samanyu</text>
   <text x="73" y="202" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="57" font-weight="700">Pattanayak<tspan fill="#c4b5fd">.</tspan></text>
-  <text x="76" y="244" fill="#a6b3c6" font-family="Segoe UI,Arial,sans-serif" font-size="19">Computer Science @ VIT Vellore</text>
+  <text x="76" y="244" fill="#a6b3c6" font-family="Segoe UI,Arial,sans-serif" font-size="19">Computer Science and Engineering @ VIT Vellore</text>
   <g fill="none" stroke="#334663" stroke-width="2">
     <path d="M755 65H843L899 121H1097M719 236H804L862 178H1100M901 50V87L953 139V252"/>
     <circle cx="969" cy="150" r="91" stroke-dasharray="3 9"/>

@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Samanyu Pattanayak — Computer Science at VIT Vellore" />
+<img src="./assets/header.svg" width="100%" alt="Samanyu Pattanayak — Computer Science and Engineering at VIT Vellore" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samanyu-pattanayak-8757551a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7DD3FC?style=for-the-badge&labelColor=161B22" alt="Connect on LinkedIn" /></a>
@@ -8,18 +8,20 @@
 
 ### A little about me
 
-I'm a Computer Science and Engineering student at VIT Vellore, interested in systems programming, compilers, quantum computing and building software that solves real world problems. I enjoy working across the stack, from debugging database queries and compiler passes to building on-device AI applications and interactive simulations.
+I'm a Computer Science and Engineering student at VIT Vellore, interested in compilers, operating systems, concurrent systems and quantum computing. I enjoy understanding how software works under the hood, contributing to open source, and building practical tools—from compiler and database fixes to AI-assisted workflows and interactive applications.
 
 ### Open-source contributions
 
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
-| [Piccolo ORM](https://github.com/piccolo-orm/piccolo) | [Fixed NULL inequality in QueryString expressions (#1455)](https://github.com/piccolo-orm/piccolo/pull/1455) | Merged |
+| [P4C — P4 compiler](https://github.com/p4lang/p4c) | [Rejected structured syntax for registered TC annotations (#6051)](https://github.com/p4lang/p4c/pull/6051), with frontend diagnostics and regression tests | Merged |
+| [Piccolo ORM](https://github.com/piccolo-orm/piccolo) | [Fixed NULL inequality in QueryString expressions (#1455)](https://github.com/piccolo-orm/piccolo/pull/1455), with SQL compilation and execution tests | Merged |
 
 ### Selected projects
 
 | Project | What it does |
 | :--- | :--- |
+| **[PatchDNA](https://github.com/SammyRyuga/patchdna)** · Hack With Hyderabad 4.0 | AI-assisted incident investigation workbench with persistent memory of failed fixes, evidence exploration and before/after comparisons. [Live demo](https://patchdna.vercel.app/). |
 | **[LayOver](https://github.com/ryanfer123/LayOver)** · COMPUTE 50 | Team-built traffic intelligence platform using SUMO, congestion forecasting, matched simulation replays and operator-reviewed interventions. |
 | **[FairBill](https://github.com/ryanfer123/FairBill)** · AgenticX 2.0 | Team-built Android billing assistant combining on-device AI, OCR and evidence-linked questions about hospital charges. [Product site](https://fairbill-product.onrender.com/). |
 | **[LifeAnchor](https://github.com/SammyRyuga/LifeAnchor)** | Voice-first, local-first Android memory companion that answers from saved records rather than guessing. [Website](https://life-anchor.onrender.com/) · [Releases](https://github.com/SammyRyuga/LifeAnchor/releases). |
@@ -39,10 +41,10 @@ I'm a Computer Science and Engineering student at VIT Vellore, interested in sys
 
 ### Research interests
 
-- Quantum programming languages, compilers and simulation
-- Concurrent systems, durable execution and software reliability
-- Software supply-chain reliability and empirical evaluation
-- Local-first and on-device AI
+- Compiler engineering, programming languages and quantum computing
+- Operating systems, concurrency and durable execution
+- Software supply-chain integrity, SBOMs and empirical evaluation
+- Local-first AI and dependable developer tools
 
 ### My toolkit
 
