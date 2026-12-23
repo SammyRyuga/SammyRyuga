@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Samanyu Pattanayak — Computer Science and Engineering at VIT Vellore" />
+<img src="./assets/header-cse.svg" width="100%" alt="Samanyu Pattanayak — Computer Science and Engineering at VIT Vellore" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samanyu-pattanayak-8757551a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7DD3FC?style=for-the-badge&labelColor=161B22" alt="Connect on LinkedIn" /></a>
